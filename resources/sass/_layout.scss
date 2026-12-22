@@ -1,3 +1,5 @@
+@use "base";
+
 .header {
 	width:100%;
 	height:90vh;
@@ -7,12 +9,12 @@
 	background-position:88% 48%;
 	background-repeat:no-repeat;
 
-	@media only screen and (max-width: $breakpoint-1060) {
+	@media only screen and (max-width: base.$breakpoint-1060) {
 		height: 50vh;
 		background-position: 85% 35%;
 	}
 
-	@media only screen and (max-width: $breakpoint-400) {
+	@media only screen and (max-width: base.$breakpoint-400) {
 		height: 40vh;
 		background-position: 95% 48%;
 	}
@@ -28,7 +30,7 @@
 		height:12rem;
 		width:auto;
 
-		@media only screen and (max-width: $breakpoint-832) {
+		@media only screen and (max-width: base.$breakpoint-832) {
 			height: 6rem;
 		}
 	}
@@ -40,18 +42,18 @@
 		flex:0 0 1px;
 		margin: 5rem 5rem 0 0;
 
-		@media only screen and (max-width: $breakpoint-832) {
+		@media only screen and (max-width: base.$breakpoint-832) {
 			margin: 2rem 5rem 0 0;
 		}
 
-		@media only screen and (max-width: $breakpoint-400) {
+		@media only screen and (max-width: base.$breakpoint-400) {
 			margin: 2rem 1rem 0 0;
 		}
 
 		& li {
 			margin-left:4rem;
 
-			@media only screen and (max-width: $breakpoint-832) {
+			@media only screen and (max-width: base.$breakpoint-832) {
 				margin-left: 3rem;
 			}
 
@@ -68,7 +70,7 @@
 				-webkit-transition: border-bottom 0.4s;
 				transition: border-bottom 0.4s;
 
-				@media only screen and (max-width: $breakpoint-832) {
+				@media only screen and (max-width: base.$breakpoint-832) {
 					font-size:1rem;
 				}
 			}
@@ -87,16 +89,16 @@
 		left: 13rem;
 		text-align:left;
 
-		@media only screen and (max-width: $breakpoint-1060) {
+		@media only screen and (max-width: base.$breakpoint-1060) {
 			left: 6rem;
 		}
 
-		@media only screen and (max-width: $breakpoint-1000) {
+		@media only screen and (max-width: base.$breakpoint-1000) {
 			top: 2rem;
 			left: 5rem;
 		}
 
-		@media only screen and (max-width: $breakpoint-600) {
+		@media only screen and (max-width: base.$breakpoint-600) {
 			// top: 7.2rem;
 			left: 3rem;
 		}
@@ -111,11 +113,11 @@
 		color:var(--color-primary);
 		letter-spacing:normal;
 		
-		@media only screen and (max-width: $breakpoint-832) {
+		@media only screen and (max-width: base.$breakpoint-832) {
 			font-size: 3rem;
 		}
 
-		@media only screen and (max-width: $breakpoint-400) {
+		@media only screen and (max-width: base.$breakpoint-400) {
 			font-size: 2.2rem;
 		}
 	}
@@ -127,16 +129,16 @@
 		font-weight: 500;
 		margin-bottom: 4rem;
 
-		@media only screen and (max-width: $breakpoint-832) {
+		@media only screen and (max-width: base.$breakpoint-832) {
 			font-size: 2.2rem;
 			margin-bottom: 2.5rem;
 		}
 
-		@media only screen and (max-width: $breakpoint-600) {
+		@media only screen and (max-width: base.$breakpoint-600) {
 			width: 45%;
 		}
 
-		@media only screen and (max-width: $breakpoint-400) {
+		@media only screen and (max-width: base.$breakpoint-400) {
 			font-size: 1.4rem;
 			margin-bottom: 1.5rem;
 			width: 45%;
@@ -147,7 +149,7 @@
 //FOR EACH SECTION
 
 .section-header {
-	@media only screen and (max-width: $breakpoint-400) {
+	@media only screen and (max-width: base.$breakpoint-400) {
 		margin-top: -6rem;
 	}
 }
@@ -159,7 +161,7 @@
 	letter-spacing:1.5px;
 	margin-bottom:1.2rem;
 
-	@media only screen and (max-width: $breakpoint-600) {
+	@media only screen and (max-width: base.$breakpoint-600) {
 		font-size: 1.8rem;
 	}
 }
@@ -170,11 +172,11 @@
 	text-transform:capitalize;
 	margin-bottom: 4rem;
 
-	@media only screen and (max-width: $breakpoint-1060) {
+	@media only screen and (max-width: base.$breakpoint-1060) {
 		font-size: 4rem;
 	}
 	
-	@media only screen and (max-width: $breakpoint-600) {
+	@media only screen and (max-width: base.$breakpoint-600) {
 		font-size: 2.4rem;
 	}
 }
@@ -199,7 +201,7 @@
     margin: 3rem 8rem 5rem;
     text-align: left;
 
-	@media only screen and (max-width: $breakpoint-600) {
+	@media only screen and (max-width: base.$breakpoint-600) {
 		font-size: 1.6rem;
 		font-weight: 400;
 		margin: 3rem 4rem 5rem;
@@ -216,7 +218,7 @@
 	align-items: center;
     background-color: #191919;
 
-	@media only screen and (max-width: $breakpoint-1000) {
+	@media only screen and (max-width: base.$breakpoint-1000) {
 		justify-content: center;
 		padding: 3rem 0;
 		gap: 20px;
@@ -229,7 +231,7 @@
 
 	&__nav {
 
-		@media only screen and (max-width: $breakpoint-832) {
+		@media only screen and (max-width: base.$breakpoint-832) {
 			margin-top:1rem;
 		}
 
